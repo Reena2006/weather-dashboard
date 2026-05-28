@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Real-time weather dashboard using Fetch API and async JavaScript"
+    >
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>
+            Weather Dashboard 🌦️
+        </h1>
+
+        <div class="search-box">
+
+            <label
+                for="city-input"
+                class="sr-only"
+            >
+                Enter City Name
+            </label>
+
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter city name"
+            >
+
+            <button id="search-btn">
+                Search
+            </button>
+
+        </div>
+
+        <section
+            class="weather-card"
+            id="weather-card"
+        >
+
+            <h2 id="city-name">
+                City Name
+            </h2>
+
+            <img
+                id="weather-icon"
+                src=""
+                alt="Weather Icon"
+            >
+
+            <p id="temperature">
+                Temperature:
+            </p>
+
+            <p id="humidity">
+                Humidity:
+            </p>
+
+            <p id="wind-speed">
+                Wind Speed:
+            </p>
+
+            <p id="weather-condition">
+                Condition:
+            </p>
+
+        </section>
+
+        <p id="error-message"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

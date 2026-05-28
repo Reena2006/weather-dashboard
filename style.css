@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+    --bg-color:#0f172a;
+    --card-color:#1e293b;
+    --primary-color:#38bdf8;
+    --text-color:#ffffff;
+    --secondary-text:#cbd5e1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a
+    );
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:var(--text-color);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+    background:var(--card-color);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:var(--primary-color);
+    font-size:2.3rem;
+}
+
+.search-box{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+input{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#334155;
+    color:white;
+    font-size:1rem;
+    outline:none;
+}
+
+button{
+    padding:15px 25px;
+    border:none;
+    border-radius:12px;
+    background:var(--primary-color);
+    color:#0f172a;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.weather-card{
+    text-align:center;
+    background:#334155;
+    padding:30px;
+    border-radius:20px;
+}
+
+.weather-card img{
+    width:100px;
+}
+
+.weather-card h2{
+    margin-bottom:15px;
+    color:var(--primary-color);
+}
+
+.weather-card p{
+    margin:10px 0;
+    font-size:1.1rem;
+    color:var(--secondary-text);
+}
+
+#error-message{
+    text-align:center;
+    color:#ef4444;
+    margin-top:20px;
+    font-weight:600;
+}
+
+.sr-only{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    border:0;
+}
+
+@media(max-width:600px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+}
